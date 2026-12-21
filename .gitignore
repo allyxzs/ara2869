@@ -1,0 +1,22 @@
+# Local-first ARA agent: keep generated and OS files out of the repository
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+.cache/
+
+
+
+
+
+
+
+
+
+
+
